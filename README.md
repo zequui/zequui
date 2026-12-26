@@ -1,16 +1,23 @@
-## Hi there 👋
+# Ezequiel Rivero
 
-<!--
-**zequui/zequui** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Business Intelligence · Estudiante de Ingeniería en Sistemas**
 
-Here are some ideas to get you started:
+Soy estudiante de Ingeniería en Sistemas en Universidad ORT Uruguay y actualmente trabajo en Metric Data BI.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Mi experiencia profesional se centra en Power BI, SQL y procesos de integración de datos. Me interesa seguir desarrollándome en Business Intelligence e ingeniería de datos.
+
+## Tecnologías con las que trabajo
+
+Power BI · SQL · Pentaho PDI · Excel
+
+## Áreas de aprendizaje
+
+- Modelado y arquitectura de datos.
+- Procesos ETL.
+- Ingeniería de datos.
+
+## Proyectos destacados
+
+**[Moltbook](https://github.com/zequui/BaseDeDatos2_FacultadORT)**
+
+Proyecto académico grupal de modelado relacional, bases de datos documentales e integración de datos.
